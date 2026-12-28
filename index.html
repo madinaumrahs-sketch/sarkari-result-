@@ -1,0 +1,2064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarkari Result : Latest Govt Jobs, Results, Admit Card 2026–2027</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background-color: #f4f4f6;
+      color: #111827;
+    }
+    .sr-crimson { background-color: #ab183d; }
+    .sr-crimson-border { border-color: #d2691e; }
+    .sr-box-header {
+      background-color: #ab183d;
+      color: #ffffff;
+      font-weight: 800;
+      text-align: center;
+      padding: 8px 10px;
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+    }
+    .sr-link {
+      color: #0b24fb;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+      transition: color 0.15s ease;
+      cursor: pointer;
+    }
+    .sr-link:hover {
+      color: #ab183d;
+    }
+    .marquee-wrap {
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+    .marquee-track {
+      display: inline-flex;
+      gap: 2.5rem;
+      animation: sr-scroll 34s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes sr-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .badge-new {
+      display: inline-block;
+      background: #dc2626;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+      margin-left: 4px;
+      vertical-align: baseline;
+      text-decoration: none;
+      display: inline-block;
+      letter-spacing: 0.03em;
+    }
+    .badge-out {
+      display: inline-block;
+      background: #15803d;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+      margin-left: 4px;
+      vertical-align: baseline;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .sr-box-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sr-box-list::-webkit-scrollbar-thumb {
+      background: #d1d5db;
+      border-radius: 4px;
+    }
+    .detail-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .detail-table th, .detail-table td {
+      border: 1px solid #374151;
+      padding: 8px 10px;
+      vertical-align: top;
+      font-size: 0.9rem;
+    }
+    .nav-item.active {
+      background-color: #ab183d;
+      color: #ffffff;
+    }
+    @media (max-width: 640px) {
+      .sr-header-title { font-size: 1.75rem !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Main Outer Container -->
+  <div class="w-full max-w-[1080px] mx-auto bg-white shadow-md flex-1 flex flex-col">
+
+    <!-- Header Banner -->
+    <header class="sr-crimson text-white px-4 py-4 sm:py-5 relative">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+        <!-- Brand Logo + Title -->
+        <button type="button" id="brandHomeBtn" class="flex items-center gap-3 text-left focus:outline-none">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white text-[#ab183d] flex items-center justify-center shrink-0 shadow">
+            <svg viewBox="0 0 64 64" class="w-11 h-11" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="28" stroke="#ab183d" stroke-width="3.5" fill="#fff5f7"/>
+              <path d="M18 24H46M18 32H40M18 40H34" stroke="#ab183d" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="44" cy="40" r="7" fill="#ab183d"/>
+              <path d="M41 40L43 42L47 38" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="sr-header-title text-3xl sm:text-4xl font-extrabold tracking-wide leading-none">
+              SARKARI RESULT
+            </h1>
+            <p class="text-xs sm:text-sm font-semibold tracking-wider text-rose-100 mt-1">
+              WWW.SARKARIRESULT.COM.CM &bull; Latest Govt Jobs &amp; Results
+            </p>
+          </div>
+        </button>
+
+        <!-- Header Action Buttons -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="langToggleBtn" class="bg-white text-[#ab183d] hover:bg-rose-50 text-xs sm:text-sm font-extrabold px-2.5 py-1.5 rounded transition shadow-sm" title="Switch Language">
+            EN / हिं
+          </button>
+          <button type="button" id="openSavedBtn" class="bg-white/15 hover:bg-white/25 border border-white/40 text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded transition flex items-center gap-1.5">
+            <span>Saved</span>
+            <span id="savedCountBadge" class="bg-amber-400 text-black font-bold px-1.5 py-0.5 rounded-full text-[11px] leading-none">0</span>
+          </button>
+          <button type="button" id="openAddPostBtn" class="bg-black hover:bg-neutral-800 text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded transition">
+            + Add Update
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Dark Navigation Bar -->
+    <nav class="bg-black text-white sticky top-0 z-30 border-b-2 border-[#ab183d]">
+      <div class="flex items-center justify-between px-2 sm:px-0">
+        <!-- Mobile Menu Toggle -->
+        <button type="button" id="mobileMenuBtn" class="sm:hidden text-white text-sm font-semibold px-3 py-2.5 flex items-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span id="mobileActiveLabel">Home</span>
+        </button>
+
+        <!-- Desktop Nav Links -->
+        <div id="navLinks" class="hidden sm:flex flex-wrap sm:flex-nowrap w-full items-stretch justify-between text-xs md:text-sm font-semibold">
+          <button type="button" data-tab="home" class="nav-item active flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Home</button>
+          <button type="button" data-tab="latestjob" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Latest Jobs</button>
+          <button type="button" data-tab="result" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Results</button>
+          <button type="button" data-tab="admitcard" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Admit Card</button>
+          <button type="button" data-tab="answerkey" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Answer Key</button>
+          <button type="button" data-tab="syllabus" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Syllabus</button>
+          <button type="button" data-tab="admission" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition border-r border-neutral-800 whitespace-nowrap">Admission</button>
+          <button type="button" data-tab="tools" class="nav-item flex-1 py-2.5 px-2 hover:bg-[#ab183d] transition whitespace-nowrap">Tools</button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileNavDropdown" class="hidden sm:hidden flex-col bg-neutral-900 border-t border-neutral-700 text-sm font-semibold">
+        <button type="button" data-tab="home" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Home</button>
+        <button type="button" data-tab="latestjob" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Latest Jobs</button>
+        <button type="button" data-tab="result" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Results</button>
+        <button type="button" data-tab="admitcard" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Admit Card</button>
+        <button type="button" data-tab="answerkey" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Answer Key</button>
+        <button type="button" data-tab="syllabus" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Syllabus</button>
+        <button type="button" data-tab="admission" class="mobile-nav-item text-left px-4 py-2.5 border-b border-neutral-800 hover:bg-[#ab183d]">Admission</button>
+        <button type="button" data-tab="tools" class="mobile-nav-item text-left px-4 py-2.5 hover:bg-[#ab183d]">Tools (Age &amp; Marks Calc)</button>
+      </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 px-3 sm:px-4 py-3 space-y-4">
+
+      <!-- Search & Filter Bar -->
+      <section class="bg-neutral-50 border border-neutral-300 rounded p-2.5 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 text-neutral-500 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search job, result, admit card (e.g., UP Police, SSC, RRB, IBPS, UPTET)..."
+            class="w-full pl-9 pr-8 py-1.5 text-sm border border-neutral-300 rounded bg-white focus:outline-none focus:ring-2 focus:ring-[#ab183d]"
+          />
+          <button type="button" id="clearSearchBtn" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-neutral-400 hover:text-neutral-700 font-bold text-sm px-1" aria-label="Clear search">&times;</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <select id="stateFilter" class="text-xs font-semibold text-neutral-700 bg-white border border-neutral-300 rounded px-2 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" aria-label="Filter by State">
+            <option value="all">All States</option>
+            <option value="ALL_INDIA">All India (Central)</option>
+            <option value="UP">Uttar Pradesh (UP)</option>
+            <option value="MP">Madhya Pradesh (MP)</option>
+            <option value="DELHI">Delhi / NCR</option>
+            <option value="RAJ">Rajasthan</option>
+            <option value="HR">Haryana</option>
+            <option value="OTHER">Other States</option>
+          </select>
+          <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-700 bg-white border border-neutral-300 rounded px-2.5 py-1.5 cursor-pointer select-none">
+            <input type="checkbox" id="newOnlyToggle" class="accent-[#ab183d] w-3.5 h-3.5" />
+            <span>New / Out Only</span>
+          </label>
+          <span id="totalMatchCount" class="text-xs font-semibold text-neutral-600 whitespace-nowrap px-1"></span>
+        </div>
+      </section>
+
+      <!-- Scrolling Breaking Ticker -->
+      <section class="border border-blue-200 bg-blue-50/70 rounded py-1.5 px-2">
+        <div class="marquee-wrap text-xs sm:text-sm font-bold text-[#0b24fb]" id="tickerContainer">
+          <div class="marquee-track" id="marqueeTrack"></div>
+        </div>
+      </section>
+
+      <!-- HOME VIEW -->
+      <div id="viewHome" class="space-y-5">
+        <!-- Welcome Strip -->
+        <div class="text-center text-xs sm:text-sm font-bold text-neutral-800 px-2">
+          Sarkari Result Portal: <span class="text-[#ab183d]">Get Online Form, Results, Admit Card, Answer Key, Syllabus &amp; Admission Updates</span>
+        </div>
+
+        <!-- 8 Vibrant Quick Highlight Boxes (Classic 2x4 Grid) -->
+        <section id="highlightBoxes" class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-2.5"></section>
+
+        <!-- Classic 3-Column Row 1: Result | Admit Card | Latest Jobs -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-3.5 items-start">
+          <!-- Result Box -->
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Result</div>
+            <ul id="homeListResult" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[420px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="result" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+
+          <!-- Admit Card Box -->
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Admit Card</div>
+            <ul id="homeListAdmitcard" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[420px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="admitcard" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+
+          <!-- Latest Jobs Box -->
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Latest Jobs</div>
+            <ul id="homeListLatestjob" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[420px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="latestjob" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Classic 3-Column Row 2: Answer Key | Syllabus | Admission -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-3.5 items-start">
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Answer Key</div>
+            <ul id="homeListAnswerkey" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[340px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="answerkey" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Syllabus</div>
+            <ul id="homeListSyllabus" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[340px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="syllabus" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Admission</div>
+            <ul id="homeListAdmission" class="sr-box-list divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug max-h-[340px] overflow-y-auto space-y-1.5"></ul>
+            <div class="px-3 py-2 text-right bg-neutral-50 border-t border-neutral-200">
+              <button type="button" data-goto="admission" class="text-xs font-extrabold text-[#0b24fb] hover:text-[#ab183d] underline">View More &raquo;</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Row 3: Important & Certificate | Quick Utility Tools -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-3.5 items-start">
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Important &amp; Certificate</div>
+            <ul id="homeListImportant" class="divide-y divide-neutral-200 px-3 py-2 text-[13px] leading-snug space-y-1.5"></ul>
+          </div>
+
+          <div class="border-2 border-[#d2691e] bg-white rounded-sm overflow-hidden flex flex-col">
+            <div class="sr-box-header">Candidate Tools</div>
+            <div class="p-3.5 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+              <button type="button" data-goto="tools" class="p-3 rounded border border-neutral-300 bg-rose-50 hover:bg-rose-100 text-left transition">
+                <div class="font-bold text-[#ab183d]">Age Calculator</div>
+                <div class="text-xs text-neutral-600 mt-0.5">Exact age check for exam cutoff dates</div>
+              </button>
+              <button type="button" data-goto="tools" class="p-3 rounded border border-neutral-300 bg-blue-50 hover:bg-blue-100 text-left transition">
+                <div class="font-bold text-blue-800">Marks / % Converter</div>
+                <div class="text-xs text-neutral-600 mt-0.5">Quick percentage &amp; CGPA calculator</div>
+              </button>
+              <button type="button" id="quickSavedBtn" class="p-3 rounded border border-neutral-300 bg-amber-50 hover:bg-amber-100 text-left transition">
+                <div class="font-bold text-amber-800">Saved Alerts</div>
+                <div class="text-xs text-neutral-600 mt-0.5">Track bookmarked jobs &amp; deadlines</div>
+              </button>
+              <button type="button" id="quickAddBtn" class="p-3 rounded border border-neutral-300 bg-emerald-50 hover:bg-emerald-100 text-left transition">
+                <div class="font-bold text-emerald-800">Publish New Post</div>
+                <div class="text-xs text-neutral-600 mt-0.5">Add custom job or result notice</div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Classic Info Block (SEO Style) -->
+        <section class="border-2 border-[#d2691e] rounded-sm overflow-hidden bg-white">
+          <div class="sr-box-header text-base sm:text-lg">About Sarkari Result Portal</div>
+          <div class="p-4 text-xs sm:text-sm text-neutral-700 leading-relaxed space-y-2.5 text-justify">
+            <p><strong>Sarkari Result</strong> provides fast updates for Central and State Government Recruitment Online Forms, Admit Cards, Exam Results, Answer Keys, Syllabus, and Admission Notices across UPSC, SSC, Railway RRB/RRC, IBPS Banking, UPSSSC, UP Police, UPESSC, Defence, and Teaching exams.</p>
+            <p>Click any post title above to open the complete notification summary table with <strong>Important Dates</strong>, <strong>Application Fee</strong>, <strong>Age Limit</strong>, <strong>Eligibility</strong>, and official portal links. Always verify final dates, fees, and PDF notifications on the respective official government website before submitting an application.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- CATEGORY LIST VIEW -->
+      <div id="viewCategory" class="hidden space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-[#ab183d] pb-2">
+          <div>
+            <h2 id="categoryViewTitle" class="text-xl font-extrabold text-[#ab183d]">Latest Jobs</h2>
+            <p id="categoryViewSubtitle" class="text-xs text-neutral-600">All updates in this category</p>
+          </div>
+          <button type="button" id="backToHomeBtn" class="self-start sm:self-auto text-xs font-bold bg-neutral-900 hover:bg-[#ab183d] text-white px-3 py-1.5 rounded transition">&larr; Back to Home</button>
+        </div>
+
+        <div class="border-2 border-[#d2691e] rounded-sm bg-white overflow-hidden">
+          <ul id="categoryFullList" class="divide-y divide-neutral-200"></ul>
+        </div>
+      </div>
+
+      <!-- TOOLS VIEW -->
+      <div id="viewTools" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-[#ab183d] pb-2">
+          <div>
+            <h2 class="text-xl font-extrabold text-[#ab183d]">Student Utility Tools</h2>
+            <p class="text-xs text-neutral-600">Essential calculators &amp; saved job tracker for government exam aspirants</p>
+          </div>
+          <button type="button" id="toolsBackHomeBtn" class="self-start sm:self-auto text-xs font-bold bg-neutral-900 hover:bg-[#ab183d] text-white px-3 py-1.5 rounded transition">&larr; Back to Home</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Age Calculator -->
+          <div class="border-2 border-[#d2691e] rounded-sm bg-white overflow-hidden">
+            <div class="sr-box-header text-base">Age Calculator (Exam Cutoff)</div>
+            <div class="p-4 space-y-3 text-sm">
+              <div>
+                <label for="dobInput" class="block text-xs font-bold text-neutral-700 mb-1">Date of Birth</label>
+                <input type="date" id="dobInput" value="2002-05-15" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+              </div>
+              <div>
+                <label for="cutoffInput" class="block text-xs font-bold text-neutral-700 mb-1">Age As On (Cutoff Date)</label>
+                <input type="date" id="cutoffInput" value="2026-07-01" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+              </div>
+              <button type="button" id="calcAgeBtn" class="w-full bg-[#ab183d] hover:bg-[#8d1230] text-white font-bold py-2 rounded transition">Calculate Exact Age</button>
+              <div id="ageResultBox" class="p-3 bg-rose-50 border border-rose-200 rounded text-center font-semibold text-neutral-800"></div>
+            </div>
+          </div>
+
+          <!-- Marks & CGPA Calculator -->
+          <div class="border-2 border-[#d2691e] rounded-sm bg-white overflow-hidden">
+            <div class="sr-box-header text-base">Percentage &amp; CGPA Calculator</div>
+            <div class="p-4 space-y-3 text-sm">
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label for="marksObtained" class="block text-xs font-bold text-neutral-700 mb-1">Marks Obtained</label>
+                  <input type="number" id="marksObtained" value="412" min="0" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+                </div>
+                <div>
+                  <label for="marksTotal" class="block text-xs font-bold text-neutral-700 mb-1">Total Marks</label>
+                  <input type="number" id="marksTotal" value="500" min="1" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+                </div>
+              </div>
+              <button type="button" id="calcPctBtn" class="w-full bg-[#0b24fb] hover:bg-blue-800 text-white font-bold py-2 rounded transition">Calculate Percentage</button>
+              <div id="pctResultBox" class="p-3 bg-blue-50 border border-blue-200 rounded text-center font-semibold text-neutral-800"></div>
+
+              <div class="pt-2 border-t border-neutral-200">
+                <label for="cgpaInput" class="block text-xs font-bold text-neutral-700 mb-1">Quick CGPA to % (CBSE × 9.5)</label>
+                <div class="flex gap-2">
+                  <input type="number" id="cgpaInput" value="8.4" step="0.1" min="0" max="10" class="flex-1 border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+                  <button type="button" id="calcCgpaBtn" class="bg-neutral-900 hover:bg-neutral-700 text-white font-bold px-3.5 py-1.5 rounded text-xs">Convert</button>
+                </div>
+                <div id="cgpaResultBox" class="text-xs font-bold text-emerald-700 mt-1.5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo & Signature Resizer Tool (Client-Side) -->
+        <div class="border-2 border-[#d2691e] rounded-sm bg-white overflow-hidden">
+          <div class="sr-box-header text-base">Photo &amp; Signature Resizer (Exam Form Tool)</div>
+          <div class="p-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm items-start">
+            <div class="space-y-3">
+              <div>
+                <label for="resizePreset" class="block text-xs font-bold text-neutral-700 mb-1">Preset Size</label>
+                <select id="resizePreset" class="w-full border border-neutral-300 rounded px-3 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-[#ab183d]">
+                  <option value="200x260">Passport Photo (200 &times; 260 px)</option>
+                  <option value="300x120">Signature (300 &times; 120 px)</option>
+                  <option value="240x240">Thumb Impression (240 &times; 240 px)</option>
+                  <option value="350x450">High-Res Photo (350 &times; 450 px)</option>
+                  <option value="custom">Custom Dimensions</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div>
+                  <label for="resizeW" class="block text-xs font-bold text-neutral-700 mb-1">Width (px)</label>
+                  <input type="number" id="resizeW" value="200" min="50" max="2000" class="w-full border border-neutral-300 rounded px-2 py-1.5 text-xs" />
+                </div>
+                <div>
+                  <label for="resizeH" class="block text-xs font-bold text-neutral-700 mb-1">Height (px)</label>
+                  <input type="number" id="resizeH" value="260" min="30" max="2000" class="w-full border border-neutral-300 rounded px-2 py-1.5 text-xs" />
+                </div>
+                <div>
+                  <label for="resizeQuality" class="block text-xs font-bold text-neutral-700 mb-1">Quality (%)</label>
+                  <input type="number" id="resizeQuality" value="80" min="20" max="100" class="w-full border border-neutral-300 rounded px-2 py-1.5 text-xs" />
+                </div>
+              </div>
+              <div>
+                <label for="resizeFileInput" class="block text-xs font-bold text-neutral-700 mb-1">Select Image (JPG / PNG)</label>
+                <input type="file" id="resizeFileInput" accept="image/*" class="w-full text-xs border border-neutral-300 rounded p-1.5 bg-neutral-50 file:mr-2 file:py-1 file:px-2.5 file:rounded file:border-0 file:text-xs file:font-bold file:bg-[#ab183d] file:text-white hover:file:bg-[#8d1230]" />
+              </div>
+              <button type="button" id="downloadResizedBtn" disabled class="w-full bg-emerald-700 disabled:bg-neutral-300 hover:bg-emerald-800 text-white font-bold py-2 rounded transition text-xs sm:text-sm">
+                Download Resized JPG
+              </button>
+              <p class="text-[11px] text-neutral-500">100% browser-based: aapki photo kisi server par upload nahi hoti.</p>
+            </div>
+            <div class="flex flex-col items-center justify-center bg-neutral-50 border border-dashed border-neutral-300 rounded p-3 min-h-[200px]">
+              <canvas id="resizeCanvas" class="max-w-full border border-neutral-300 bg-white rounded shadow-sm"></canvas>
+              <div id="resizeMetaText" class="text-xs font-semibold text-neutral-600 mt-2 text-center">Upload a photo or signature to preview</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Saved Bookmarks Panel -->
+        <div class="border-2 border-[#d2691e] rounded-sm bg-white overflow-hidden">
+          <div class="sr-box-header text-base">Your Saved Jobs &amp; Alerts</div>
+          <ul id="toolsSavedList" class="divide-y divide-neutral-200"></ul>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-neutral-300 px-4 py-5 mt-6 text-xs">
+      <div class="flex flex-col sm:flex-row justify-between gap-4 border-b border-neutral-700 pb-4">
+        <div>
+          <div class="text-white font-extrabold text-sm tracking-wide">SARKARI RESULT PORTAL</div>
+          <p class="mt-1 text-neutral-400 max-w-md">
+            Demo / template portal modeled after SarkariResult.com.cm. Always cross-check dates, fees, and PDF notifications on official government websites.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 items-start font-semibold">
+          <button type="button" data-goto="latestjob" class="hover:text-white">Latest Jobs</button>
+          <button type="button" data-goto="result" class="hover:text-white">Results</button>
+          <button type="button" data-goto="admitcard" class="hover:text-white">Admit Card</button>
+          <button type="button" data-goto="answerkey" class="hover:text-white">Answer Key</button>
+          <button type="button" data-goto="tools" class="hover:text-white">Age Calculator</button>
+          <button type="button" data-info-modal="about" class="hover:text-white underline">About Us</button>
+          <button type="button" data-info-modal="privacy" class="hover:text-white underline">Privacy Policy</button>
+          <button type="button" data-info-modal="disclaimer" class="hover:text-white underline">Disclaimer</button>
+          <button type="button" data-info-modal="contact" class="hover:text-white underline">Contact Us</button>
+        </div>
+      </div>
+      <div class="pt-3 flex flex-col sm:flex-row justify-between items-center gap-2 text-neutral-500">
+        <span>Sample data updated: December 2026</span>
+        <span>Not affiliated with any government agency or official SarkariResult trademark.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- POST DETAIL MODAL (Classic Sarkari Result Detail Page Format) -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-start justify-center p-2 sm:p-5 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-3xl rounded shadow-2xl overflow-hidden my-4 border-2 border-[#ab183d]">
+      <!-- Modal Header -->
+      <div class="sr-crimson text-white px-4 py-3 flex items-center justify-between gap-2 sticky top-0 z-10">
+        <span id="modalCategoryTag" class="text-xs font-extrabold uppercase tracking-wider bg-black/30 px-2 py-0.5 rounded">Details</span>
+        <div class="flex items-center gap-2">
+          <button type="button" id="modalBookmarkBtn" class="bg-white/20 hover:bg-white/30 text-white text-xs font-bold px-2.5 py-1 rounded transition">Save</button>
+          <button type="button" id="modalShareBtn" class="bg-white/20 hover:bg-white/30 text-white text-xs font-bold px-2.5 py-1 rounded transition">Copy Share</button>
+          <button type="button" id="closeDetailModal" class="bg-black/40 hover:bg-black text-white font-bold px-2.5 py-1 rounded text-sm leading-none" aria-label="Close modal">&times;</button>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div id="detailModalBody" class="p-4 sm:p-6 space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- ADD CUSTOM POST MODAL -->
+  <div id="addPostModal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-3" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-lg rounded shadow-2xl overflow-hidden border-2 border-[#ab183d]">
+      <div class="sr-crimson text-white px-4 py-3 flex items-center justify-between">
+        <h3 class="font-extrabold text-sm sm:text-base">Add New Job / Result / Update</h3>
+        <button type="button" id="closeAddPostModal" class="text-white font-bold text-lg leading-none px-1">&times;</button>
+      </div>
+      <form id="addPostForm" class="p-4 space-y-3 text-sm">
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Post Title *</label>
+          <input type="text" id="newPostTitle" required placeholder="e.g., SSC CGL 2027 Online Form" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1">Category *</label>
+            <select id="newPostCategory" class="w-full border border-neutral-300 rounded px-2.5 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-[#ab183d]">
+              <option value="latestjob">Latest Jobs</option>
+              <option value="result">Result</option>
+              <option value="admitcard">Admit Card</option>
+              <option value="answerkey">Answer Key</option>
+              <option value="syllabus">Syllabus</option>
+              <option value="admission">Admission</option>
+              <option value="important">Important</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1">Organization / Board</label>
+            <input type="text" id="newPostOrg" placeholder="e.g., SSC / UPSSSC" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1">Last Date / Release Date</label>
+            <input type="text" id="newPostDate" placeholder="e.g., 31/01/2027" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1">Badge</label>
+            <select id="newPostBadge" class="w-full border border-neutral-300 rounded px-2.5 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-[#ab183d]">
+              <option value="NEW">NEW</option>
+              <option value="OUT">OUT</option>
+              <option value="">None</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Short Summary</label>
+          <textarea id="newPostSummary" rows="2" placeholder="Brief notification details..." class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Official Website URL (optional)</label>
+          <input type="url" id="newPostUrl" placeholder="https://ssc.gov.in/" class="w-full border border-neutral-300 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancelAddPostBtn" class="px-3.5 py-1.5 text-xs font-bold rounded border border-neutral-300 hover:bg-neutral-100">Cancel</button>
+          <button type="submit" class="px-4 py-1.5 text-xs font-bold rounded bg-[#ab183d] hover:bg-[#8d1230] text-white">Publish Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- INFO / LEGAL MODAL (About, Privacy, Disclaimer, Contact) -->
+  <div id="infoModal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-3" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-lg rounded shadow-2xl overflow-hidden border-2 border-[#ab183d]">
+      <div class="sr-crimson text-white px-4 py-3 flex items-center justify-between">
+        <h3 id="infoModalTitle" class="font-extrabold text-sm sm:text-base">About Us</h3>
+        <button type="button" id="closeInfoModal" class="text-white font-bold text-lg leading-none px-1">&times;</button>
+      </div>
+      <div id="infoModalBody" class="p-4 text-xs sm:text-sm text-neutral-700 leading-relaxed space-y-2.5 max-h-[70vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] bg-neutral-900 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded shadow-lg"></div>
+
+  <script>
+    // Grounded dataset sourced from Sarkari Result listings (Dec 2026)
+    const INITIAL_POSTS = [
+      // RESULTS
+      {
+        id: 'res-1', category: 'result', badge: 'OUT',
+        title: 'Railway RRB Technician CEN 02/2026 Result 2026',
+        org: 'Railway Recruitment Board (RRB)',
+        updated: '26 December 2026',
+        lastDate: 'Result Released',
+        summary: 'Railway Recruitment Board (RRB) has declared the Technician CEN 02/2026 Result. Candidates can check their merit status on their regional RRB portal.',
+        dates: ['Exam Notification: 2026', 'Result Available: December 2026'],
+        fees: ['Check Official Notice for any objection / DV details'],
+        ageLimit: 'As per Railway RRB CEN 02/2026 Rules',
+        eligibility: 'Candidates who appeared in RRB Technician CEN 02/2026 exam.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-2', category: 'result', badge: 'OUT',
+        title: 'SSC Stenographer Result 2026',
+        org: 'Staff Selection Commission (SSC)',
+        updated: '25 December 2026',
+        lastDate: 'Result Released',
+        summary: 'SSC has published the Stenographer Grade C & D Examination 2026 Result. Shortlisted candidates should prepare for skill test & document verification.',
+        dates: ['Result Declared: December 2026', 'Skill Test Date: As per Schedule'],
+        fees: ['No fee to check result'],
+        ageLimit: 'As per SSC Stenographer 2026 Rules',
+        eligibility: 'Enrolled candidates of SSC Stenographer 2026.',
+        url: 'https://ssc.gov.in/'
+      },
+      {
+        id: 'res-3', category: 'result', badge: 'OUT',
+        title: 'IIM CAT 2026 Entrance Exam Result / Score Card',
+        org: 'Indian Institutes of Management (IIM)',
+        updated: '24 December 2026',
+        lastDate: 'Score Card Live',
+        summary: 'IIM CAT 2026 Entrance Exam Result and Score Card have been released online. Download using User ID and Password.',
+        dates: ['Result Declared: December 2026'],
+        fees: ['No fee to download scorecard'],
+        ageLimit: 'As per CAT 2026 brochure',
+        eligibility: 'Appeared candidates of CAT 2026.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-4', category: 'result', badge: 'OUT',
+        title: 'IBPS Clerk 16th Prelims Result / Score Card 2026',
+        org: 'Institute of Banking Personnel Selection (IBPS)',
+        updated: '23 December 2026',
+        lastDate: 'Score Card Live',
+        summary: 'IBPS Clerk 16th Prelims Result and Score Card 2026 are available. Qualified candidates can download Mains Admit Card.',
+        dates: ['Prelims Result: December 2026', 'Mains Exam: As per Schedule'],
+        fees: ['No fee to check result'],
+        ageLimit: '20 – 28 Years (as per IBPS Rules)',
+        eligibility: 'Graduate candidates appeared in IBPS Clerk 16th Pre.',
+        url: 'https://www.ibps.in/'
+      },
+      {
+        id: 'res-5', category: 'result', badge: '',
+        title: 'UPSSSC Pharmacist Mains Exam Result 2026 | Advt No 01-Exam/2026',
+        org: 'UPSSSC Lucknow',
+        updated: '22 December 2026',
+        lastDate: 'Result Released',
+        summary: 'UPSSSC has issued the Mains Exam Result for Pharmacist Recruitment under Advt No 01-Exam/2026.',
+        dates: ['Result Released: December 2026'],
+        fees: ['No fee to check result'],
+        ageLimit: 'As per UPSSSC Advt 01-Exam/2026',
+        eligibility: 'Appeared Mains candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-6', category: 'result', badge: '',
+        title: 'SSC GD Constable PET / PST Result 2026',
+        org: 'Staff Selection Commission (SSC)',
+        updated: '21 December 2026',
+        lastDate: 'Result Released',
+        summary: 'SSC GD Constable Physical Efficiency Test (PET) and Physical Standard Test (PST) Result 2026 has been published.',
+        dates: ['PET/PST Result: December 2026'],
+        fees: ['No fee to view result'],
+        ageLimit: '18 – 23 Years (relaxation extra)',
+        eligibility: 'Qualified written exam candidates.',
+        url: 'https://ssc.gov.in/'
+      },
+      {
+        id: 'res-7', category: 'result', badge: '',
+        title: 'Railway RRB NTPC Graduate Level Final Result 2026',
+        org: 'Railway Recruitment Board (RRB)',
+        updated: '20 December 2026',
+        lastDate: 'Final Result',
+        summary: 'RRB NTPC Graduate Level Final Result 2026 has been declared across participating railway zones.',
+        dates: ['Final Result: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per RRB NTPC Rules',
+        eligibility: 'Appeared candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-8', category: 'result', badge: '',
+        title: 'UPSSSC UP Lekhpal Final Result 2026',
+        org: 'UPSSSC',
+        updated: '18 December 2026',
+        lastDate: 'Final Result',
+        summary: 'Uttar Pradesh Subordinate Service Selection Commission has announced the UP Lekhpal Final Result 2026.',
+        dates: ['Final Result: December 2026'],
+        fees: ['No fee'],
+        ageLimit: '18 – 40 Years',
+        eligibility: 'Shortlisted DV candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-9', category: 'result', badge: '',
+        title: 'Delhi High Court JJA Mains Result 2026',
+        org: 'Delhi High Court',
+        updated: '17 December 2026',
+        lastDate: 'Result Released',
+        summary: 'Delhi High Court Junior Judicial Assistant (JJA) Mains Result 2026 is now available.',
+        dates: ['Mains Result: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per DHC Rules',
+        eligibility: 'Appeared Mains candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-10', category: 'result', badge: '',
+        title: 'Rajasthan RPSC RAS Pre Result 2026',
+        org: 'RPSC Ajmer',
+        updated: '16 December 2026',
+        lastDate: 'Pre Result',
+        summary: 'Rajasthan Public Service Commission (RPSC) has declared the RAS Pre Result 2026 with Marks.',
+        dates: ['Pre Result: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per RPSC Rules',
+        eligibility: 'Appeared Prelims candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+      {
+        id: 'res-11', category: 'result', badge: '',
+        title: 'IBPS RRB 15th Officer Scale I Mains Score Card 2026',
+        org: 'IBPS',
+        updated: '15 December 2026',
+        lastDate: 'Score Card Live',
+        summary: 'IBPS RRB 15th Gramin Bank Officer Scale I Mains Score Card 2026 released.',
+        dates: ['Score Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: '18 – 30 Years',
+        eligibility: 'Appeared Mains candidates.',
+        url: 'https://www.ibps.in/'
+      },
+
+      // ADMIT CARDS
+      {
+        id: 'adm-1', category: 'admitcard', badge: 'NEW',
+        title: 'ISRO URSC Technician and Driver Admit Card 2026',
+        org: 'ISRO URSC',
+        updated: '27 December 2026',
+        lastDate: 'Download Now',
+        summary: 'ISRO U R Rao Satellite Centre has released Technician and Driver Admit Card 2026.',
+        dates: ['Admit Card Available: December 2026', 'Exam Date: As per Admit Card'],
+        fees: ['No fee to download'],
+        ageLimit: 'As per ISRO URSC notice',
+        eligibility: 'Registered applicants.',
+        url: 'https://www.sarkariresult.com/admitcard/'
+      },
+      {
+        id: 'adm-2', category: 'admitcard', badge: 'NEW',
+        title: 'UPESSC UP TGT Teacher Admit Card 2026',
+        org: 'UP Education Service Selection Commission',
+        updated: '25 December 2026',
+        lastDate: 'Download Now',
+        summary: 'UPESSC Trained Graduate Teacher (TGT) Admit Card 2026 for 17,735 posts (Advt No 07/2026).',
+        dates: ['Application Begin: 24/10/2026', 'Exam Date: 23–24 December 2026', 'Exam City Available: 12/12/2026'],
+        fees: ['No fee to download admit card'],
+        ageLimit: '21 – 62 Years (as on 01/07/2026)',
+        eligibility: 'Bachelor/Master in related subject with B.Ed.',
+        url: 'https://www.sarkariresult.com/2026/upessc-up-tgt-07-2026/'
+      },
+      {
+        id: 'adm-3', category: 'admitcard', badge: 'NEW',
+        title: 'IBPS Clerk 16th Mains Admit Card 2026',
+        org: 'IBPS',
+        updated: '24 December 2026',
+        lastDate: 'Download Now',
+        summary: 'Prelims qualified candidates can download IBPS Clerk 16th Mains Call Letter.',
+        dates: ['Mains Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: '20 – 28 Years',
+        eligibility: 'IBPS Clerk 16th Prelims Qualified.',
+        url: 'https://www.ibps.in/'
+      },
+      {
+        id: 'adm-4', category: 'admitcard', badge: '',
+        title: 'Railway RRB NTPC 10+2 Under Graduate Exam City Details 2026',
+        org: 'Railway Recruitment Board (RRB)',
+        updated: '23 December 2026',
+        lastDate: 'City Slip Live',
+        summary: 'Check RRB NTPC 10+2 Under Graduate Exam City & Date intimation slip.',
+        dates: ['Exam City Details: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per CEN 07/2026',
+        eligibility: 'Registered 10+2 NTPC applicants.',
+        url: 'https://www.sarkariresult.com/admitcard/'
+      },
+      {
+        id: 'adm-5', category: 'admitcard', badge: '',
+        title: 'UPSC Principal and Vice Principal Admit Card 2026 (828 Post)',
+        org: 'Union Public Service Commission (UPSC)',
+        updated: '22 December 2026',
+        lastDate: 'Download Now',
+        summary: 'UPSC Principal and Vice Principal Recruitment 2026 Admit Card for 828 posts.',
+        dates: ['Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per UPSC notice',
+        eligibility: 'Registered applicants.',
+        url: 'https://www.sarkariresult.com/admitcard/'
+      },
+      {
+        id: 'adm-6', category: 'admitcard', badge: '',
+        title: 'CISF Paramedical Staff Recruitment 2026 Admit Card',
+        org: 'Central Industrial Security Force (CISF)',
+        updated: '21 December 2026',
+        lastDate: 'Download Now',
+        summary: 'CISF Paramedical Staff Recruitment 2026 Admit Card released.',
+        dates: ['Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per CISF notice',
+        eligibility: 'Registered candidates.',
+        url: 'https://www.sarkariresult.com/admitcard/'
+      },
+      {
+        id: 'adm-7', category: 'admitcard', badge: '',
+        title: 'SSC 10+2 CHSL Tier 1 Admit Card 2026',
+        org: 'Staff Selection Commission (SSC)',
+        updated: '20 December 2026',
+        lastDate: 'Download Now',
+        summary: 'Download SSC 10+2 CHSL Tier 1 Region-wise Admit Card & check application status.',
+        dates: ['Tier 1 Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: '18 – 27 Years',
+        eligibility: '10+2 Intermediate registered candidates.',
+        url: 'https://ssc.gov.in/'
+      },
+      {
+        id: 'adm-8', category: 'admitcard', badge: '',
+        title: 'Haryana Teacher Eligibility Test HTET Admit Card 2026',
+        org: 'BSEH Haryana',
+        updated: '19 December 2026',
+        lastDate: 'Download Now',
+        summary: 'BSEH has issued Haryana TET (HTET) Admit Card 2026.',
+        dates: ['Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per HTET Rules',
+        eligibility: 'Registered HTET candidates.',
+        url: 'https://www.sarkariresult.com/admitcard/'
+      },
+      {
+        id: 'adm-9', category: 'admitcard', badge: '',
+        title: 'UPSSSC Auditor and Assistant Accountant Admit Card 2026',
+        org: 'UPSSSC',
+        updated: '18 December 2026',
+        lastDate: '1957 Post',
+        summary: 'UPSSSC Advt No. 14-Exam/2026 Auditor & Assistant Accountant Admit Card for 1,957 posts.',
+        dates: ['Application Begin: 14/07/2026', 'Last Date: 03/08/2026', 'Admit Card Available: 16/12/2026', 'Exam City: 20/12/2026'],
+        fees: ['Check notice for Mains fee schedule'],
+        ageLimit: '21 – 40 Years (as on 01/07/2026)',
+        eligibility: 'UPSSSC PET 2025 Score Card + B.Com / PG Diploma Accountancy + O Level.',
+        url: 'https://www.sarkariresult.com/2026/upsssc-14-exam-2026/'
+      },
+      {
+        id: 'adm-10', category: 'admitcard', badge: '',
+        title: 'NTA CSIR UGC NET December 2026 Admit Card',
+        org: 'National Testing Agency (NTA)',
+        updated: '17 December 2026',
+        lastDate: 'Download Now',
+        summary: 'NTA CSIR UGC NET December 2026 Admit Card released online.',
+        dates: ['Admit Card: December 2026'],
+        fees: ['No fee'],
+        ageLimit: 'As per CSIR UGC NET rules',
+        eligibility: 'Registered candidates.',
+        url: 'https://nta.ac.in/'
+      },
+
+      // LATEST JOBS
+      {
+        id: 'job-1', category: 'latestjob', badge: 'NEW',
+        title: 'UP Police Constable Online Form 2026',
+        org: 'UPPRPB Lucknow',
+        updated: '27 December 2026',
+        lastDate: '10/01/2027',
+        summary: 'Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) invites online applications for UP Police Constable Recruitment 2026.',
+        dates: ['Last Date for Apply Online: 10/01/2027', 'Exam Date: As per Schedule'],
+        fees: ['Check official UPPRPB notification for category-wise fee'],
+        ageLimit: 'As per UPPRPB Constable Rules',
+        eligibility: 'Read full official notification for educational & physical criteria.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-2', category: 'latestjob', badge: 'NEW',
+        title: 'UP Police SI Confidential / ASI Clerk & Account Online Form 2026',
+        org: 'UPPRPB Lucknow',
+        updated: '26 December 2026',
+        lastDate: '17/01/2027',
+        summary: 'Apply online for UP Police Sub Inspector Confidential and Assistant Sub Inspector Clerk / Accounts posts.',
+        dates: ['Last Date for Apply Online: 17/01/2027'],
+        fees: ['Check official notification for exact fee details'],
+        ageLimit: 'As per UPPRPB Notification',
+        eligibility: 'Check official notification for graduation & typing/O-level requirements.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-3', category: 'latestjob', badge: 'NEW',
+        title: 'UPSRTC Bus Conductor Online Form 2027',
+        org: 'UPSRTC Uttar Pradesh',
+        updated: '26 December 2026',
+        lastDate: '08/01/2027',
+        summary: 'Uttar Pradesh State Road Transport Corporation (UPSRTC) Bus Conductor recruitment online form 2027.',
+        dates: ['Last Date for Apply Online: 08/01/2027'],
+        fees: ['Refer to official notification'],
+        ageLimit: 'As per UPSRTC rules',
+        eligibility: 'Read official notification before applying.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-4', category: 'latestjob', badge: 'NEW',
+        title: 'LIC HFL Junior Assistant Online Form 2027',
+        org: 'LIC Housing Finance Limited',
+        updated: '25 December 2026',
+        lastDate: '10/01/2027',
+        summary: 'LIC HFL invites online applications for Junior Assistant recruitment 2027.',
+        dates: ['Last Date for Apply Online: 10/01/2027'],
+        fees: ['Refer to official LIC HFL notification'],
+        ageLimit: 'As per LIC HFL notification',
+        eligibility: 'Read full official advertisement.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-5', category: 'latestjob', badge: 'NEW',
+        title: 'MPPSC Pre 2027 Online Form',
+        org: 'Madhya Pradesh PSC',
+        updated: '24 December 2026',
+        lastDate: '08/01/2027',
+        summary: 'MPPSC State Service Examination (Pre) 2027 Online Form is open for eligible graduates.',
+        dates: ['Last Date for Apply Online: 08/01/2027'],
+        fees: ['Check official MPPSC notification'],
+        ageLimit: 'As per MPPSC rules',
+        eligibility: 'Bachelor degree in any recognized university.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-6', category: 'latestjob', badge: 'NEW',
+        title: 'UPTET February 2027 Exam Online Form 2026',
+        org: 'UPESSC / UP Govt',
+        updated: '24 December 2026',
+        lastDate: '30/12/2026',
+        summary: 'Uttar Pradesh Teacher Eligibility Test (UPTET) February 2027 Online Registration closing soon on 30 December 2026.',
+        dates: ['Last Date for Apply Online: 30/12/2026', 'Exam Month: February 2027'],
+        fees: ['Check official UPTET brochure for Paper I / II fee'],
+        ageLimit: 'As per UPTET rules',
+        eligibility: 'Teaching qualification (D.El.Ed / B.Ed etc.) as per notification.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-7', category: 'latestjob', badge: '',
+        title: 'Railway RRC WR Mumbai Apprentices Online Form 2027',
+        org: 'RRC Western Railway',
+        updated: '22 December 2026',
+        lastDate: '23/01/2027',
+        summary: 'Western Railway RRC Mumbai invites online applications for Apprentice training slots.',
+        dates: ['Last Date for Apply Online: 23/01/2027'],
+        fees: ['Refer to RRC WR official notice'],
+        ageLimit: 'As per Railway Apprentice rules',
+        eligibility: 'Class 10 + ITI in relevant trade (verify notice).',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-8', category: 'latestjob', badge: '',
+        title: 'Indian Navy SSC Officers Jan 2028 Batch Online Form 2027',
+        org: 'Indian Navy',
+        updated: '21 December 2026',
+        lastDate: '04/02/2027',
+        summary: 'Join Indian Navy Short Service Commission (SSC) Officers January 2028 Batch online form.',
+        dates: ['Last Date for Apply Online: 04/02/2027'],
+        fees: ['Refer to Join Indian Navy notification'],
+        ageLimit: 'As per branch criteria',
+        eligibility: 'Check branch-wise engineering/graduation criteria.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-9', category: 'latestjob', badge: '',
+        title: 'Allahabad High Court UP HJS Online Form 2027',
+        org: 'Allahabad High Court',
+        updated: '20 December 2026',
+        lastDate: '15/03/2027',
+        summary: 'UP Higher Judicial Service (HJS) Direct Recruitment 2027 online form at Allahabad High Court.',
+        dates: ['Last Date for Apply Online: 15/03/2027'],
+        fees: ['Refer to official AHC notification'],
+        ageLimit: 'As per UP HJS rules',
+        eligibility: 'LLB & required bar practice experience.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-10', category: 'latestjob', badge: '',
+        title: 'IOCL Mathura Refinery Apprentice Online Form 2026 (59 Post)',
+        org: 'Indian Oil (IOCL)',
+        updated: '19 December 2026',
+        lastDate: '07/01/2027',
+        summary: 'IOCL Mathura Refinery invites online applications for 59 Apprentice vacancies.',
+        dates: ['Last Date for Apply Online: 07/01/2027'],
+        fees: ['Check official IOCL notice'],
+        ageLimit: 'As per IOCL rules',
+        eligibility: 'Trade/Technician Apprentice criteria in official notice.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-11', category: 'latestjob', badge: '',
+        title: 'PGIMER Chandigarh Group B and C Online Form 2026',
+        org: 'PGIMER Chandigarh',
+        updated: '18 December 2026',
+        lastDate: '30/01/2027',
+        summary: 'PGIMER Chandigarh recruitment for various Group B & C posts.',
+        dates: ['Last Date for Apply Online: 30/01/2027'],
+        fees: ['Refer to PGIMER notice'],
+        ageLimit: 'Post-wise',
+        eligibility: 'Refer to official notification.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+      {
+        id: 'job-12', category: 'latestjob', badge: '',
+        title: 'IPPB Junior Associate and Assistant Manager Online Form 2026',
+        org: 'India Post Payments Bank (IPPB)',
+        updated: '17 December 2026',
+        lastDate: '10/01/2027',
+        summary: 'Apply online for IPPB Junior Associate and Assistant Manager posts.',
+        dates: ['Last Date for Apply Online: 10/01/2027'],
+        fees: ['Refer to official IPPB notification'],
+        ageLimit: 'As per IPPB rules',
+        eligibility: 'Read full official advertisement.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      },
+
+      // ANSWER KEY
+      {
+        id: 'ak-1', category: 'answerkey', badge: 'NEW',
+        title: 'UPESSC UP TGT Teacher Answer Key 2026 (17735 Post)',
+        org: 'UPESSC',
+        updated: '25 December 2026',
+        lastDate: 'Download Now',
+        summary: 'UPESSC has released UP TGT Teacher Answer Key 2026 for 17,735 posts (Advt No 07/2026).',
+        dates: ['Exam Date: 23–24 December 2026', 'Answer Key Available: 25/12/2026'],
+        fees: ['No fee to download'],
+        ageLimit: '21 – 62 Years',
+        eligibility: '16,193 Balak + 1,542 Balika posts.',
+        url: 'https://www.sarkariresult.com/2026/upessc-up-tgt-07-2026/'
+      },
+      {
+        id: 'ak-2', category: 'answerkey', badge: 'NEW',
+        title: 'NTA UGC NET December 2026 Answer Key',
+        org: 'National Testing Agency (NTA)',
+        updated: '27 December 2026',
+        lastDate: 'Released',
+        summary: 'Download NTA UGC NET December 2026 Answer Key & check question paper response sheet.',
+        dates: ['Published: December 2026'],
+        fees: ['Check official notice for objection fee'],
+        ageLimit: 'As per UGC NET Rules',
+        eligibility: 'Appeared candidates.',
+        url: 'https://nta.ac.in/'
+      },
+      {
+        id: 'ak-3', category: 'answerkey', badge: '',
+        title: 'UPSSSC Auditor and Assistant Accountant Answer Key 2026 (1957 Post)',
+        org: 'UPSSSC',
+        updated: '23 December 2026',
+        lastDate: 'Released',
+        summary: 'UPSSSC Auditor & Assistant Accountant Advt No. 14-Exam/2026 Answer Key for 1,957 posts.',
+        dates: ['Application Begin: 14/07/2026', 'Last Date: 03/08/2026', 'Admit Card: 16/12/2026'],
+        fees: ['No fee to view key'],
+        ageLimit: '21 – 40 Years',
+        eligibility: 'B.Com / PG Diploma Accountancy + O Level + PET 2025.',
+        url: 'https://www.sarkariresult.com/2026/upsssc-14-exam-2026/'
+      },
+      {
+        id: 'ak-4', category: 'answerkey', badge: '',
+        title: 'UPSSSC PET Final Answer Key with Question Paper 2026',
+        org: 'UPSSSC',
+        updated: '16 December 2026',
+        lastDate: 'Revised Key',
+        summary: 'Revised Answer Key & Master Question Papers for UPSSSC PET 2026 exams held on 25, 30 Oct & 01 Nov 2026.',
+        dates: ['Exam Dates: 25, 30 Oct & 01 Nov 2026', 'Answer Key: 02/11/2026', 'Revised Answer Key: 15/12/2026'],
+        fees: ['No fee'],
+        ageLimit: '18 – 40 Years (Scorecard valid 3 years)',
+        eligibility: 'Class 10 High School minimum.',
+        url: 'https://www.sarkariresult.com/2026/upsssc-pet-exam-jun26/'
+      },
+      {
+        id: 'ak-5', category: 'answerkey', badge: '',
+        title: 'UPESSC UP Primary Teacher Super TET Answer Key 2026 (12405 Post)',
+        org: 'UPESSC',
+        updated: '04 December 2026',
+        lastDate: 'Released',
+        summary: 'UPESSC Primary Teacher Class 1–5 (Advt No 05/2026) Answer Key for 12,405 posts.',
+        dates: ['Exam Date: 03–04 December 2026', 'Answer Key Available: 04/12/2026'],
+        fees: ['No fee to view'],
+        ageLimit: '21 – 40 Years',
+        eligibility: 'Refer to Advt No 05/2026.',
+        url: 'https://www.sarkariresult.com/2026/upessc-up-primary-teacher-05-2026/'
+      },
+      {
+        id: 'ak-6', category: 'answerkey', badge: '',
+        title: 'SSC Selection Post 14th Answer Key 2026 (3003 Post)',
+        org: 'SSC',
+        updated: '09 October 2026',
+        lastDate: 'Released',
+        summary: 'SSC Phase-XIV Selection Post Matric, Inter & Graduate Level Answer Key for 3,003 posts.',
+        dates: ['Application: 13/04/2026 – 04/05/2026', 'Exam Date: 16–26 Sep 2026', 'Answer Key: 09/10/2026'],
+        fees: ['Gen/EWS/OBC: Rs. 100/- | SC/ST/PH/Female: Rs. 0/-'],
+        ageLimit: '18 – 25/30 Years (Post wise)',
+        eligibility: 'UR: 1534 | EWS: 271 | OBC: 667 | SC: 346 | ST: 185 (Total 3003).',
+        url: 'https://www.sarkariresult.com/ssc/ssc-selection-post-14th-2026/'
+      },
+      {
+        id: 'ak-7', category: 'answerkey', badge: '',
+        title: 'UPESSC UP Assistant Professor Answer Key 2026 (1936 Post)',
+        org: 'UPESSC',
+        updated: '23 November 2026',
+        lastDate: 'Released',
+        summary: 'UPESSC Assistant Professor Advt No 04/2026 Answer Key for 1,936 posts.',
+        dates: ['Exam Date: 19–20 Nov 2026', 'Answer Key: 22/11/2026'],
+        fees: ['No fee to view'],
+        ageLimit: 'Maximum 62 Years',
+        eligibility: 'Master Degree with 55% + NET/SET/SLET/PhD.',
+        url: 'https://www.sarkariresult.com/2026/upessc-assistant-professor-04-2026/'
+      },
+      {
+        id: 'ak-8', category: 'answerkey', badge: '',
+        title: 'Railway RRB Paramedical CEN 05/2026 Answer Key',
+        org: 'Railway Recruitment Board (RRB)',
+        updated: '14 December 2026',
+        lastDate: 'Released',
+        summary: 'Railway RRB Paramedical Categories CEN 05/2026 Answer Key released.',
+        dates: ['Released: December 2026'],
+        fees: ['No fee to view'],
+        ageLimit: 'As per CEN 05/2026',
+        eligibility: 'Appeared candidates.',
+        url: 'https://www.sarkariresult.com/answerkey/'
+      },
+
+      // SYLLABUS
+      {
+        id: 'syl-1', category: 'syllabus', badge: '',
+        title: 'UP Police Constable Exam Syllabus & Pattern 2026',
+        org: 'UPPRPB',
+        updated: '2026',
+        lastDate: 'PDF Guide',
+        summary: 'General Knowledge, General Hindi, Numerical & Mental Ability, Mental Aptitude / IQ / Reasoning.',
+        dates: ['Updated for 2026 Recruitment Cycle'],
+        fees: ['Free Download'],
+        ageLimit: 'As per official notification',
+        eligibility: 'Verify latest paper pattern on official UPPRPB site.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'syl-2', category: 'syllabus', badge: '',
+        title: 'UPTET February 2027 Paper I & II Syllabus',
+        org: 'UPESSC',
+        updated: '2026',
+        lastDate: 'PDF Guide',
+        summary: 'Child Development & Pedagogy, Language I & II, Mathematics, EVS / Social Studies / Science.',
+        dates: ['Exam Scheduled: Feb 2027'],
+        fees: ['Free Guide'],
+        ageLimit: 'As per UPTET brochure',
+        eligibility: 'Check official UPTET syllabus PDF.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'syl-3', category: 'syllabus', badge: '',
+        title: 'UPSSSC PET 2026 Official Syllabus',
+        org: 'UPSSSC',
+        updated: '2026',
+        lastDate: 'PDF Guide',
+        summary: 'Indian History, Geography, Economy, Constitution, General Science, Arithmetic, Hindi, English, Reasoning, Current Affairs.',
+        dates: ['Scorecard valid for 3 Years'],
+        fees: ['Free Guide'],
+        ageLimit: '18 – 40 Years',
+        eligibility: 'Class 10 minimum.',
+        url: 'https://www.sarkariresult.com/2026/upsssc-pet-exam-jun26/'
+      },
+      {
+        id: 'syl-4', category: 'syllabus', badge: '',
+        title: 'SSC Selection Post 14th & CHSL Syllabus 2026',
+        org: 'SSC',
+        updated: '2026',
+        lastDate: 'PDF Guide',
+        summary: 'General Intelligence, General Awareness, Quantitative Aptitude, English Language (Matric, Inter & Graduate levels).',
+        dates: ['Updated 2026'],
+        fees: ['Free Guide'],
+        ageLimit: 'Post-wise',
+        eligibility: 'Refer to SSC official brochure.',
+        url: 'https://ssc.gov.in/'
+      },
+      {
+        id: 'syl-5', category: 'syllabus', badge: '',
+        title: 'MPPSC Pre 2027 Exam Syllabus',
+        org: 'MPPSC',
+        updated: '2026',
+        lastDate: 'PDF Guide',
+        summary: 'General Studies Paper I & General Aptitude Paper II covering MP History, Polity, Economy & Current Events.',
+        dates: ['Last Date to Apply: 08/01/2027'],
+        fees: ['Free Guide'],
+        ageLimit: 'As per MPPSC rules',
+        eligibility: 'Check official MPPSC website.',
+        url: 'https://www.sarkariresult.com/'
+      },
+
+      // ADMISSION
+      {
+        id: 'adms-1', category: 'admission', badge: 'NEW',
+        title: 'NTA CUET PG 2027 Online Form',
+        org: 'National Testing Agency (NTA)',
+        updated: '26 December 2026',
+        lastDate: 'Apply Online',
+        summary: 'Common University Entrance Test (CUET PG) 2027 Online Application Form for central & participating universities.',
+        dates: ['Status: Apply Online Active'],
+        fees: ['Check NTA CUET PG 2027 Information Bulletin'],
+        ageLimit: 'No age bar as per standard NTA norms (verify university criteria)',
+        eligibility: 'Final year or passed Bachelor degree.',
+        url: 'https://nta.ac.in/'
+      },
+      {
+        id: 'adms-2', category: 'admission', badge: 'NEW',
+        title: 'KIITEE 2027 Admissions Online Form',
+        org: 'KIIT University',
+        updated: '24 December 2026',
+        lastDate: 'Open',
+        summary: 'KIIT Entrance Examination (KIITEE) 2027 admission online application.',
+        dates: ['Status: Open'],
+        fees: ['Verify on official admission portal'],
+        ageLimit: 'Course-wise',
+        eligibility: 'Refer to brochure.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'adms-3', category: 'admission', badge: '',
+        title: 'KVS Class 1 Online Form 2027',
+        org: 'Kendriya Vidyalaya Sangathan',
+        updated: '22 December 2026',
+        lastDate: 'Open',
+        summary: 'KVS Class 1 Admission 2027–28 online registration details and guidelines.',
+        dates: ['Check official KVS portal for exact dates'],
+        fees: ['Refer to KVS Admission Guidelines'],
+        ageLimit: 'As per KVS admission norms',
+        eligibility: 'Check official brochure.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'adms-4', category: 'admission', badge: '',
+        title: 'NTA NIFTEE Admission Exam City 2027',
+        org: 'NTA / NIFT',
+        updated: '21 December 2026',
+        lastDate: 'City Slip Live',
+        summary: 'Check NTA NIFTEE 2027 Entrance Exam City details online.',
+        dates: ['Exam City Available: December 2026'],
+        fees: ['No fee to check city slip'],
+        ageLimit: 'As per NIFTEE brochure',
+        eligibility: 'Registered applicants.',
+        url: 'https://nta.ac.in/'
+      },
+      {
+        id: 'adms-5', category: 'admission', badge: 'OUT',
+        title: 'CLAT 2027 Admission Result',
+        org: 'Consortium of NLUs',
+        updated: '18 December 2026',
+        lastDate: 'Result Out',
+        summary: 'Common Law Admission Test (CLAT) 2027 Result and counselling notice.',
+        dates: ['Result Available: December 2026'],
+        fees: ['Check official notice for counselling fee'],
+        ageLimit: 'As per CLAT rules',
+        eligibility: 'Appeared CLAT 2027 candidates.',
+        url: 'https://www.sarkariresult.com/result/'
+      },
+
+      // IMPORTANT & CERTIFICATE
+      {
+        id: 'imp-1', category: 'important', badge: 'NEW',
+        title: 'UP CM Kamal Yojna Online Form 2026',
+        org: 'Government of Uttar Pradesh',
+        updated: '26 December 2026',
+        lastDate: 'Open',
+        summary: 'Check eligibility and online application guidelines for UP CM Kamal Yojna 2026.',
+        dates: ['Status: Active'],
+        fees: ['Verify on official state portal'],
+        ageLimit: 'As per scheme guidelines',
+        eligibility: 'Check official notice.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'imp-2', category: 'important', badge: '',
+        title: 'NTA UGC NET June 2026 E-Certificate Download',
+        org: 'NTA',
+        updated: '22 December 2026',
+        lastDate: 'Download Now',
+        summary: 'Qualified candidates of NTA UGC NET June 2026 can download their official E-Certificate.',
+        dates: ['Available: December 2026'],
+        fees: ['Free Download'],
+        ageLimit: 'N/A',
+        eligibility: 'UGC NET June 2026 Qualified.',
+        url: 'https://nta.ac.in/'
+      },
+      {
+        id: 'imp-3', category: 'important', badge: '',
+        title: 'UPSSSC Exam Calendar 2027 (01/01/2027 to 31/03/2027)',
+        org: 'UPSSSC',
+        updated: '20 December 2026',
+        lastDate: 'Notice Out',
+        summary: 'Official UPSSSC examination schedule covering January to March 2027.',
+        dates: ['Coverage: 01/01/2027 to 31/03/2027'],
+        fees: ['Free PDF'],
+        ageLimit: 'N/A',
+        eligibility: 'All UPSSSC aspirants.',
+        url: 'https://www.sarkariresult.com/'
+      },
+      {
+        id: 'imp-4', category: 'important', badge: '',
+        title: 'Indian Airforce AFCAT 01/2027 Edit / Correction Form',
+        org: 'Indian Air Force',
+        updated: '24 December 2026',
+        lastDate: '27/12/2026',
+        summary: 'AFCAT 01/2027 correction window details and official portal link.',
+        dates: ['Correction Last Date: 27/12/2026'],
+        fees: ['Refer to AFCAT portal'],
+        ageLimit: 'As per AFCAT 01/2027',
+        eligibility: 'Registered AFCAT candidates.',
+        url: 'https://afcat.cdac.in/'
+      },
+      {
+        id: 'imp-5', category: 'important', badge: '',
+        title: 'UP Anganwadi Helper Online Form 2026 (District Wise)',
+        org: 'UP ICDS',
+        updated: '18 December 2026',
+        lastDate: 'District Wise',
+        summary: 'District-wise recruitment schedule for UP Anganwadi Helper vacancies.',
+        dates: ['Last Date: District Wise'],
+        fees: ['Refer to district advertisement'],
+        ageLimit: 'As per UP Anganwadi notice',
+        eligibility: 'Read district-wise notification.',
+        url: 'https://www.sarkariresult.com/latestjob/'
+      }
+    ];
+
+    const HIGHLIGHT_CARDS = [
+      { postId: 'job-6', label: 'UPTET Feb 2027\nApply Online', bg: '#868a08' },
+      { postId: 'job-2', label: 'UP Police SI / ASI\nApply Online', bg: '#0404b4' },
+      { postId: 'job-1', label: 'UP Police Constable\n2026 Apply Online', bg: '#fb5e03' },
+      { postId: 'job-3', label: 'UPSRTC Bus Conductor\nApply Online', bg: '#8c0101' },
+      { postId: 'job-4', label: 'LIC HFL Junior Asst\n2027 Apply Online', bg: '#d90429' },
+      { postId: 'adms-1', label: 'NTA CUET PG 2027\nApply Online', bg: '#0b610b' },
+      { postId: 'job-5', label: 'MPPSC Pre 2027\nOnline Form', bg: '#c9184a' },
+      { postId: 'res-1', label: 'RRB Technician CEN\n02/2026 Result', bg: '#0066cc' }
+    ];
+
+    const CATEGORY_META = {
+      result: { title: 'Results', subtitle: 'Latest Sarkari Exam Results, Merit Lists & Score Cards' },
+      admitcard: { title: 'Admit Card', subtitle: 'Download Hall Tickets, Call Letters & Exam City Slips' },
+      latestjob: { title: 'Latest Jobs', subtitle: 'Central & State Govt Recruitment Online Forms' },
+      answerkey: { title: 'Answer Key', subtitle: 'Official Provisional & Final Answer Keys' },
+      syllabus: { title: 'Syllabus', subtitle: 'Exam Pattern & Topic-wise Syllabus Guides' },
+      admission: { title: 'Admission', subtitle: 'University Entrance Exams & Admission Notices' },
+      important: { title: 'Important & Certificate', subtitle: 'Certificates, Correction Windows & Calendars' }
+    };
+
+    const STORAGE_KEY_SAVED = 'sr_portal_saved_ids_v1';
+    const STORAGE_KEY_CUSTOM = 'sr_portal_custom_posts_v1';
+
+    let savedIds = [];
+    let customPosts = [];
+    let activeTab = 'home';
+    let currentModalPostId = null;
+
+    function loadState() {
+      try {
+        const s = localStorage.getItem(STORAGE_KEY_SAVED);
+        if (s) savedIds = JSON.parse(s);
+        const c = localStorage.getItem(STORAGE_KEY_CUSTOM);
+        if (c) customPosts = JSON.parse(c);
+      } catch (e) {
+        savedIds = [];
+        customPosts = [];
+      }
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify(savedIds));
+        localStorage.setItem(STORAGE_KEY_CUSTOM, JSON.stringify(customPosts));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function getAllPosts() {
+      return [...customPosts, ...INITIAL_POSTS];
+    }
+
+    function getFilteredPosts(cat) {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const newOnly = document.getElementById('newOnlyToggle').checked;
+      return getAllPosts().filter(p => {
+        if (cat && p.category !== cat) return false;
+        if (newOnly && !p.badge) return false;
+        if (!q) return true;
+        return (
+          p.title.toLowerCase().includes(q) ||
+          (p.org || '').toLowerCase().includes(q) ||
+          (p.summary || '').toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q)
+        );
+      });
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    function badgeHtml(badge) {
+      if (badge === 'NEW') return '<span class="badge-new">NEW</span>';
+      if (badge === 'OUT') return '<span class="badge-out">OUT</span>';
+      return '';
+    }
+
+    function renderTicker() {
+      const items = [
+        'UP CM Kamal Yojna Online Form 2026',
+        'UPSRTC Bus Conductor Online Form 2027',
+        'UP Police Constable Online Form 2026 (Last Date: 10/01/2027)',
+        'UPTET February 2027 Apply Online (Last Date: 30/12/2026)',
+        'Railway RRB Technician CEN 02/2026 Result OUT',
+        'LIC HFL Junior Assistant Online Form 2027',
+        'NTA CUET PG 2027 Admissions Online Form'
+      ];
+      const track = document.getElementById('marqueeTrack');
+      const html = items.map(text => `<span class="cursor-default">✦ ${text}</span>`).join('');
+      track.innerHTML = html + html;
+    }
+
+    function renderHighlightBoxes() {
+      const wrap = document.getElementById('highlightBoxes');
+      wrap.innerHTML = HIGHLIGHT_CARDS.map(card => `
+        <button
+          type="button"
+          data-post-id="${card.postId}"
+          style="background-color:${card.bg};"
+          class="post-trigger text-white font-extrabold text-center rounded-sm px-2 py-4 sm:py-5 text-xs sm:text-sm leading-snug shadow hover:brightness-110 active:scale-[0.99] transition whitespace-pre-line min-h-[72px] flex items-center justify-center"
+        >${card.label}</button>
+      `).join('');
+    }
+
+    function renderHomeList(elementId, category) {
+      const ul = document.getElementById(elementId);
+      const list = getFilteredPosts(category);
+      if (list.length === 0) {
+        ul.innerHTML = '<li class="py-4 text-center text-xs text-neutral-500">No matching updates found.</li>';
+        return;
+      }
+      ul.innerHTML = list.map(p => `
+        <li class="pt-1.5 first:pt-0">
+          <button type="button" data-post-id="${p.id}" class="post-trigger sr-link text-left leading-snug inline">• ${p.title}${badgeHtml(p.badge)}</button>
+        </li>
+      `).join('');
+    }
+
+    function renderHome() {
+      renderHomeList('homeListResult', 'result');
+      renderHomeList('homeListAdmitcard', 'admitcard');
+      renderHomeList('homeListLatestjob', 'latestjob');
+      renderHomeList('homeListAnswerkey', 'answerkey');
+      renderHomeList('homeListSyllabus', 'syllabus');
+      renderHomeList('homeListAdmission', 'admission');
+      renderHomeList('homeListImportant', 'important');
+    }
+
+    function renderCategoryView(cat) {
+      const meta = CATEGORY_META[cat] || { title: 'Updates', subtitle: '' };
+      document.getElementById('categoryViewTitle').textContent = meta.title;
+      document.getElementById('categoryViewSubtitle').textContent = meta.subtitle;
+
+      const ul = document.getElementById('categoryFullList');
+      const list = getFilteredPosts(cat);
+      if (list.length === 0) {
+        ul.innerHTML = '<li class="p-6 text-center text-sm text-neutral-500">No updates match your current search filter.</li>';
+        return;
+      }
+      ul.innerHTML = list.map(p => {
+        const isSaved = savedIds.includes(p.id);
+        return `
+          <li class="p-3 sm:px-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-neutral-50">
+            <div>
+              <button type="button" data-post-id="${p.id}" class="post-trigger sr-link text-left text-sm sm:text-[15px]">
+                ${p.title}
+              </button>${badgeHtml(p.badge)}
+              <div class="text-xs text-neutral-500 mt-0.5">${p.org || 'Govt Portal'} &bull; Updated: ${p.updated || 'Dec 2026'}</div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-neutral-100 border border-neutral-300 text-neutral-700">${p.lastDate || 'View'}</span>
+              <button type="button" data-toggle-save="${p.id}" class="text-xs font-bold px-2 py-0.5 rounded border ${isSaved ? 'bg-amber-400 border-amber-500 text-black' : 'bg-white border-neutral-300 text-neutral-700 hover:bg-neutral-100'}">
+                ${isSaved ? 'Saved' : 'Save'}
+              </button>
+            </div>
+          </li>
+        `;
+      }).join('');
+    }
+
+    function renderSavedToolsList() {
+      const ul = document.getElementById('toolsSavedList');
+      const savedPosts = getAllPosts().filter(p => savedIds.includes(p.id));
+      if (savedPosts.length === 0) {
+        ul.innerHTML = '<li class="p-5 text-center text-sm text-neutral-500">No saved jobs yet. Click <strong>Save</strong> on any job, result, or admit card to track it here.</li>';
+        return;
+      }
+      ul.innerHTML = savedPosts.map(p => `
+        <li class="p-3 flex items-center justify-between gap-2 hover:bg-neutral-50">
+          <div>
+            <button type="button" data-post-id="${p.id}" class="post-trigger sr-link text-sm text-left">${p.title}</button>
+            <div class="text-xs text-neutral-500">${(CATEGORY_META[p.category] || {}).title || p.category} &bull; ${p.lastDate || ''}</div>
+          </div>
+          <button type="button" data-toggle-save="${p.id}" class="text-xs font-bold text-red-700 hover:underline shrink-0">Remove</button>
+        </li>
+      `).join('');
+    }
+
+    function updateSavedBadge() {
+      document.getElementById('savedCountBadge').textContent = savedIds.length;
+    }
+
+    function updateTotalCount() {
+      const q = document.getElementById('searchInput').value.trim();
+      const newOnly = document.getElementById('newOnlyToggle').checked;
+      const el = document.getElementById('totalMatchCount');
+      const count = getFilteredPosts(activeTab !== 'home' && activeTab !== 'tools' ? activeTab : null).length;
+      el.textContent = (q || newOnly) ? `${count} match${count === 1 ? '' : 'es'}` : `${getAllPosts().length} updates`;
+    }
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll('.nav-item').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+      const labelMap = {
+        home: 'Home', latestjob: 'Latest Jobs', result: 'Results',
+        admitcard: 'Admit Card', answerkey: 'Answer Key',
+        syllabus: 'Syllabus', admission: 'Admission', tools: 'Tools'
+      };
+      document.getElementById('mobileActiveLabel').textContent = labelMap[tab] || 'Menu';
+      document.getElementById('mobileNavDropdown').classList.add('hidden');
+
+      document.getElementById('viewHome').classList.toggle('hidden', tab !== 'home');
+      document.getElementById('viewCategory').classList.toggle('hidden', tab === 'home' || tab === 'tools');
+      document.getElementById('viewTools').classList.toggle('hidden', tab !== 'tools');
+
+      refreshView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function refreshView() {
+      if (activeTab === 'home') {
+        renderHome();
+      } else if (activeTab === 'tools') {
+        renderSavedToolsList();
+      } else {
+        renderCategoryView(activeTab);
+      }
+      updateSavedBadge();
+      updateTotalCount();
+    }
+
+    function toggleSave(postId) {
+      if (savedIds.includes(postId)) {
+        savedIds = savedIds.filter(id => id !== postId);
+        showToast('Removed from Saved Alerts');
+      } else {
+        savedIds.push(postId);
+        showToast('Saved to your Alerts!');
+      }
+      persistState();
+      updateSavedBadge();
+      if (currentModalPostId === postId) {
+        updateModalSaveButton();
+      }
+      refreshView();
+    }
+
+    function updateModalSaveButton() {
+      const btn = document.getElementById('modalBookmarkBtn');
+      const isSaved = savedIds.includes(currentModalPostId);
+      btn.textContent = isSaved ? '★ Saved' : '☆ Save';
+      btn.className = isSaved
+        ? 'bg-amber-400 text-black text-xs font-bold px-2.5 py-1 rounded transition'
+        : 'bg-white/20 hover:bg-white/30 text-white text-xs font-bold px-2.5 py-1 rounded transition';
+    }
+
+    function openDetailModal(postId) {
+      const post = getAllPosts().find(p => p.id === postId);
+      if (!post) return;
+      currentModalPostId = postId;
+
+      document.getElementById('modalCategoryTag').textContent = (CATEGORY_META[post.category] || {}).title || 'Details';
+      updateModalSaveButton();
+
+      const datesHtml = (post.dates || ['Check official notice']).map(d => `<li>• ${d}</li>`).join('');
+      const feesHtml = (post.fees || ['Refer to official notification']).map(f => `<li>• ${f}</li>`).join('');
+      const safeUrl = (post.url && /^https?:\/\//i.test(post.url)) ? post.url : 'https://www.sarkariresult.com/';
+
+      document.getElementById('detailModalBody').innerHTML = `
+        <div class="text-center border-b border-neutral-200 pb-3">
+          <h2 class="text-lg sm:text-xl font-extrabold text-[#ab183d]">${post.title}</h2>
+          <p class="text-xs font-bold text-neutral-600 mt-1">
+            ${post.org || 'Official Board'} &bull; Post Update: ${post.updated || 'December 2026'}
+          </p>
+        </div>
+
+        <p class="text-xs sm:text-sm text-neutral-800 leading-relaxed bg-neutral-50 border border-neutral-200 p-3 rounded">
+          <strong class="text-[#ab183d]">Short Information:</strong> ${post.summary || 'Read the official notification carefully before applying or downloading.'}
+        </p>
+
+        <table class="detail-table">
+          <thead>
+            <tr class="bg-rose-50">
+              <th class="w-1/2 text-center font-extrabold text-green-700">Important Dates</th>
+              <th class="w-1/2 text-center font-extrabold text-green-700">Application Fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><ul class="space-y-1 text-xs sm:text-sm">${datesHtml}</ul></td>
+              <td><ul class="space-y-1 text-xs sm:text-sm">${feesHtml}</ul></td>
+            </tr>
+            <tr class="bg-rose-50">
+              <th colspan="2" class="text-center font-extrabold text-green-700">Age Limit &amp; Eligibility Details</th>
+            </tr>
+            <tr>
+              <td colspan="2" class="text-xs sm:text-sm space-y-1">
+                <div><strong>Age Limit:</strong> ${post.ageLimit || 'As per official notification rules.'}</div>
+                <div><strong>Eligibility / Vacancy Info:</strong> ${post.eligibility || 'Refer to official notification.'}</div>
+              </td>
+            </tr>
+            <tr class="bg-rose-50">
+              <th colspan="2" class="text-center font-extrabold text-pink-700">Some Useful Important Links</th>
+            </tr>
+            <tr>
+              <td class="font-bold text-neutral-800 text-xs sm:text-sm">Official Portal / Check Update</td>
+              <td class="text-center">
+                <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="text-[#0b24fb] font-extrabold underline hover:text-[#ab183d] text-xs sm:text-sm">
+                  Click Here &nearr;
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td class="font-bold text-neutral-800 text-xs sm:text-sm">Always Verify Source</td>
+              <td class="text-center text-xs text-neutral-600">Official Board Website Only</td>
+            </tr>
+          </tbody>
+        </table>
+      `;
+
+      document.getElementById('detailModal').classList.remove('hidden');
+    }
+
+    function closeDetailModal() {
+      document.getElementById('detailModal').classList.add('hidden');
+      currentModalPostId = null;
+    }
+
+    function copyShareText() {
+      const post = getAllPosts().find(p => p.id === currentModalPostId);
+      if (!post) return;
+      const text = `${post.title}\n${post.org || ''} | ${post.lastDate || ''}\nLink: ${post.url || 'https://www.sarkariresult.com/'}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast('Post details copied to clipboard!'))
+          .catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Post details copied!');
+      } catch (e) {
+        showToast('Could not copy automatically.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Age Calculator
+    function calculateAge() {
+      const dobVal = document.getElementById('dobInput').value;
+      const cutVal = document.getElementById('cutoffInput').value;
+      const box = document.getElementById('ageResultBox');
+      if (!dobVal || !cutVal) {
+        box.textContent = 'Please select both dates.';
+        return;
+      }
+      const dob = new Date(dobVal + 'T00:00:00');
+      const cut = new Date(cutVal + 'T00:00:00');
+      if (cut < dob) {
+        box.textContent = 'Cutoff date must be after Date of Birth.';
+        return;
+      }
+      let years = cut.getFullYear() - dob.getFullYear();
+      let months = cut.getMonth() - dob.getMonth();
+      let days = cut.getDate() - dob.getDate();
+
+      if (days < 0) {
+        months -= 1;
+        const prevMonth = new Date(cut.getFullYear(), cut.getMonth(), 0);
+        days += prevMonth.getDate();
+      }
+      if (months < 0) {
+        years -= 1;
+        months += 12;
+      }
+      box.innerHTML = `<span class="text-lg font-extrabold text-[#ab183d]">${years} Years, ${months} Months, ${days} Days</span>`;
+    }
+
+    function calculatePercentage() {
+      const obt = parseFloat(document.getElementById('marksObtained').value);
+      const tot = parseFloat(document.getElementById('marksTotal').value);
+      const box = document.getElementById('pctResultBox');
+      if (isNaN(obt) || isNaN(tot) || tot <= 0) {
+        box.textContent = 'Enter valid marks (Total > 0).';
+        return;
+      }
+      const pct = ((obt / tot) * 100).toFixed(2);
+      box.innerHTML = `<span class="text-lg font-extrabold text-[#0b24fb]">${pct}%</span>`;
+    }
+
+    function calculateCgpa() {
+      const cgpa = parseFloat(document.getElementById('cgpaInput').value);
+      const box = document.getElementById('cgpaResultBox');
+      if (isNaN(cgpa) || cgpa < 0 || cgpa > 10) {
+        box.textContent = 'Enter CGPA between 0 and 10.';
+        return;
+      }
+      box.textContent = `Approx Percentage: ${(cgpa * 9.5).toFixed(2)}%`;
+    }
+
+    // Event Delegation & Setup
+    function initEvents() {
+      document.getElementById('brandHomeBtn').addEventListener('click', () => switchTab('home'));
+      document.getElementById('backToHomeBtn').addEventListener('click', () => switchTab('home'));
+      document.getElementById('toolsBackHomeBtn').addEventListener('click', () => switchTab('home'));
+
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileNavDropdown').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.nav-item, .mobile-nav-item').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.querySelectorAll('[data-goto]').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.goto));
+      });
+
+      document.getElementById('openSavedBtn').addEventListener('click', () => switchTab('tools'));
+      document.getElementById('quickSavedBtn').addEventListener('click', () => switchTab('tools'));
+
+      // Search & Filter
+      const searchInput = document.getElementById('searchInput');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      searchInput.addEventListener('input', () => {
+        clearBtn.classList.toggle('hidden', !searchInput.value);
+        refreshView();
+      });
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        refreshView();
+      });
+      document.getElementById('newOnlyToggle').addEventListener('change', refreshView);
+
+      // Post click & save delegation
+      document.addEventListener('click', (e) => {
+        const trigger = e.target.closest('.post-trigger');
+        if (trigger && trigger.dataset.postId) {
+          openDetailModal(trigger.dataset.postId);
+          return;
+        }
+        const saveBtn = e.target.closest('[data-toggle-save]');
+        if (saveBtn) {
+          toggleSave(saveBtn.dataset.toggleSave);
+        }
+      });
+
+      // Detail Modal
+      document.getElementById('closeDetailModal').addEventListener('click', closeDetailModal);
+      document.getElementById('detailModal').addEventListener('click', (e) => {
+        if (e.target.id === 'detailModal') closeDetailModal();
+      });
+      document.getElementById('modalBookmarkBtn').addEventListener('click', () => {
+        if (currentModalPostId) toggleSave(currentModalPostId);
+      });
+      document.getElementById('modalShareBtn').addEventListener('click', copyShareText);
+
+      // Add Post Modal
+      const openAdd = () => document.getElementById('addPostModal').classList.remove('hidden');
+      const closeAdd = () => document.getElementById('addPostModal').classList.add('hidden');
+      document.getElementById('openAddPostBtn').addEventListener('click', openAdd);
+      document.getElementById('quickAddBtn').addEventListener('click', openAdd);
+      document.getElementById('closeAddPostModal').addEventListener('click', closeAdd);
+      document.getElementById('cancelAddPostBtn').addEventListener('click', closeAdd);
+      document.getElementById('addPostModal').addEventListener('click', (e) => {
+        if (e.target.id === 'addPostModal') closeAdd();
+      });
+
+      document.getElementById('addPostForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('newPostTitle').value.trim();
+        if (!title) return;
+        const category = document.getElementById('newPostCategory').value;
+        const org = document.getElementById('newPostOrg').value.trim() || 'Official Board';
+        const lastDate = document.getElementById('newPostDate').value.trim() || 'Updated Today';
+        const badge = document.getElementById('newPostBadge').value;
+        const summary = document.getElementById('newPostSummary').value.trim() || 'New update published via portal.';
+        const url = document.getElementById('newPostUrl').value.trim() || 'https://www.sarkariresult.com/';
+
+        const newPost = {
+          id: 'custom-' + Date.now(),
+          category, badge, title, org,
+          updated: 'Just Now',
+          lastDate,
+          summary,
+          dates: [`Last Date / Status: ${lastDate}`],
+          fees: ['Check official notification'],
+          ageLimit: 'As per official notice',
+          eligibility: 'Verify details on official website.',
+          url
+        };
+        customPosts.unshift(newPost);
+        persistState();
+        e.target.reset();
+        closeAdd();
+        switchTab(category);
+        showToast('New update published successfully!');
+      });
+
+      // Utility calculators
+      document.getElementById('calcAgeBtn').addEventListener('click', calculateAge);
+      document.getElementById('calcPctBtn').addEventListener('click', calculatePercentage);
+      document.getElementById('calcCgpaBtn').addEventListener('click', calculateCgpa);
+
+      // Escape key closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDetailModal();
+          closeAdd();
+        }
+      });
+    }
+
+    
+    // State detection helper for existing + custom posts
+    function detectState(p) {
+      const txt = ((p.title || '') + ' ' + (p.org || '') + ' ' + (p.summary || '')).toLowerCase();
+      if (/(up\s|upsssc|upessc|upprpb|upsrtc|uttar pradesh|allahabad|lucknow|mathura|uptet|lekhpal)/.test(txt)) return 'UP';
+      if (/(mppsc|madhya pradesh|mp\s)/.test(txt)) return 'MP';
+      if (/(delhi|dsssb|pgimer|du\s)/.test(txt)) return 'DELHI';
+      if (/(rajasthan|rpsc|ajmer)/.test(txt)) return 'RAJ';
+      if (/(haryana|htet|bseh)/.test(txt)) return 'HR';
+      if (/(ssc|rrb|rrc|railway|ibps|upsc|nta|isro|cisf|indian navy|afcat|airforce|lic|ippb|iim|clat|kvs|kiitee)/.test(txt)) return 'ALL_INDIA';
+      return 'OTHER';
+    }
+
+    // Override getFilteredPosts to include State Filter
+    const __origGetFilteredPosts = getFilteredPosts;
+    getFilteredPosts = function(cat) {
+      const base = __origGetFilteredPosts(cat);
+      const stEl = document.getElementById('stateFilter');
+      const st = stEl ? stEl.value : 'all';
+      if (st === 'all') return base;
+      return base.filter(p => detectState(p) === st);
+    };
+
+    // Hindi / English Toggle
+    let currentLang = 'en';
+    const LANG_PACK = {
+      en: {
+        nav: { home: 'Home', latestjob: 'Latest Jobs', result: 'Results', admitcard: 'Admit Card', answerkey: 'Answer Key', syllabus: 'Syllabus', admission: 'Admission', tools: 'Tools' },
+        search: 'Search job, result, admit card (e.g., UP Police, SSC, RRB, IBPS, UPTET)...',
+        newOnly: 'New / Out Only',
+        saved: 'Saved',
+        add: '+ Add Update',
+        boxHeaders: ['Result', 'Admit Card', 'Latest Jobs', 'Answer Key', 'Syllabus', 'Admission', 'Important & Certificate', 'Candidate Tools']
+      },
+      hi: {
+        nav: { home: 'होम', latestjob: 'लेटेस्ट जॉब्स', result: 'रिज़ल्ट', admitcard: 'एडमिट कार्ड', answerkey: 'आंसर की', syllabus: 'सिलेबस', admission: 'एडमिशन', tools: 'टूल्स' },
+        search: 'जॉब, रिज़ल्ट या एडमिट कार्ड खोजें (जैसे: UP Police, SSC, RRB, UPTET)...',
+        newOnly: 'केवल न्यू / आउट',
+        saved: 'सेव्ड',
+        add: '+ नया अपडेट',
+        boxHeaders: ['रिज़ल्ट (Result)', 'एडमिट कार्ड (Admit Card)', 'लेटेस्ट जॉब्स (Latest Jobs)', 'आंसर की (Answer Key)', 'सिलेबस (Syllabus)', 'एडमिशन (Admission)', 'महत्वपूर्ण एवं सर्टिफिकेट', 'अभ्यर्थी टूल्स (Tools)']
+      }
+    };
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const pack = LANG_PACK[lang];
+      document.querySelectorAll('.nav-item, .mobile-nav-item').forEach(btn => {
+        const key = btn.dataset.tab;
+        if (pack.nav[key]) btn.textContent = pack.nav[key];
+      });
+      document.getElementById('searchInput').placeholder = pack.search;
+      const newLbl = document.querySelector('#newOnlyToggle + span');
+      if (newLbl) newLbl.textContent = pack.newOnly;
+      const openAddBtn = document.getElementById('openAddPostBtn');
+      if (openAddBtn) openAddBtn.textContent = pack.add;
+      const savedLbl = document.querySelector('#openSavedBtn span:first-child');
+      if (savedLbl) savedLbl.textContent = pack.saved;
+      const headers = document.querySelectorAll('#viewHome .sr-box-header');
+      pack.boxHeaders.forEach((txt, idx) => {
+        if (headers[idx]) headers[idx].textContent = txt;
+      });
+      document.getElementById('langToggleBtn').textContent = lang === 'en' ? 'EN / हिं' : 'हिं / EN';
+      showToast(lang === 'hi' ? 'भाषा हिंदी में बदल गई' : 'Language switched to English');
+    }
+
+    // Photo & Signature Resizer
+    let loadedResizeImg = null;
+    function renderResizedCanvas() {
+      const canvas = document.getElementById('resizeCanvas');
+      const ctx = canvas.getContext('2d');
+      const w = Math.max(50, Math.min(2000, parseInt(document.getElementById('resizeW').value, 10) || 200));
+      const h = Math.max(30, Math.min(2000, parseInt(document.getElementById('resizeH').value, 10) || 260));
+      const q = Math.max(20, Math.min(100, parseInt(document.getElementById('resizeQuality').value, 10) || 80)) / 100;
+      const meta = document.getElementById('resizeMetaText');
+      const dlBtn = document.getElementById('downloadResizedBtn');
+
+      if (!loadedResizeImg) {
+        canvas.width = 200;
+        canvas.height = 120;
+        ctx.fillStyle = '#f9fafb';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#9ca3af';
+        ctx.font = '12px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('No image selected', 100, 64);
+        dlBtn.disabled = true;
+        return;
+      }
+
+      canvas.width = w;
+      canvas.height = h;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, w, h);
+
+      // Cover-fit image nicely without distortion
+      const imgRatio = loadedResizeImg.width / loadedResizeImg.height;
+      const boxRatio = w / h;
+      let sx = 0, sy = 0, sw = loadedResizeImg.width, sh = loadedResizeImg.height;
+      if (imgRatio > boxRatio) {
+        sw = loadedResizeImg.height * boxRatio;
+        sx = (loadedResizeImg.width - sw) / 2;
+      } else {
+        sh = loadedResizeImg.width / boxRatio;
+        sy = (loadedResizeImg.height - sh) / 2;
+      }
+      ctx.drawImage(loadedResizeImg, sx, sy, sw, sh, 0, 0, w, h);
+
+      const dataUrl = canvas.toDataURL('image/jpeg', q);
+      const approxKb = Math.round((dataUrl.length * 3 / 4) / 1024);
+      meta.textContent = `Ready: ${w} × ${h} px • Approx ${approxKb} KB (JPG)`;
+      dlBtn.disabled = false;
+    }
+
+    // Legal / Info Modal content
+    const INFO_CONTENT = {
+      about: {
+        title: 'About Us',
+        body: '<p><strong>Sarkari Result Portal</strong> is a fast, mobile-friendly job alert template designed for Indian government exam aspirants preparing for SSC, Railway RRB/RRC, UPSC, IBPS, UPSSSC, UP Police, Teaching & Defence exams.</p><p>It includes quick search, state-wise filtering, bookmark alerts, and built-in student utilities like Age Calculator, Percentage/CGPA Converter, and Photo/Signature Resizer.</p>'
+      },
+      privacy: {
+        title: 'Privacy Policy',
+        body: '<p>This client-side portal does not collect or send your personal data, saved alerts, or uploaded photos to any external server.</p><p>Bookmarked posts and custom updates are stored locally inside your own browser storage. All photo/signature resizing happens offline inside your browser.</p>'
+      },
+      disclaimer: {
+        title: 'Disclaimer',
+        body: '<p>This website is an independent demo/template portal inspired by SarkariResult.com.cm and is <strong>not affiliated with any government ministry, recruitment board, or official SarkariResult trademark</strong>.</p><p>Always verify final dates, fees, vacancies, and PDF notifications directly on the respective official government website before applying.</p>'
+      },
+      contact: {
+        title: 'Contact Us',
+        body: '<p>To turn this template into a live website, update this Contact section with your own support email, Telegram channel link, and WhatsApp alert group link.</p><p>Recommended live hosting options: <strong>Netlify</strong>, <strong>Vercel</strong>, or <strong>GitHub Pages</strong> with a custom domain.</p>'
+      }
+    };
+
+    function initUpgrades() {
+      document.getElementById('langToggleBtn').addEventListener('click', () => {
+        applyLanguage(currentLang === 'en' ? 'hi' : 'en');
+      });
+      document.getElementById('stateFilter').addEventListener('change', refreshView);
+
+      // Photo Resizer listeners
+      document.getElementById('resizePreset').addEventListener('change', (e) => {
+        const val = e.target.value;
+        if (val !== 'custom') {
+          const [w, h] = val.split('x');
+          document.getElementById('resizeW').value = w;
+          document.getElementById('resizeH').value = h;
+          renderResizedCanvas();
+        }
+      });
+      ['resizeW', 'resizeH', 'resizeQuality'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          document.getElementById('resizePreset').value = 'custom';
+          renderResizedCanvas();
+        });
+      });
+      document.getElementById('resizeFileInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            loadedResizeImg = img;
+            renderResizedCanvas();
+            showToast('Image loaded & resized!');
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+      document.getElementById('downloadResizedBtn').addEventListener('click', () => {
+        if (!loadedResizeImg) return;
+        const canvas = document.getElementById('resizeCanvas');
+        const q = Math.max(20, Math.min(100, parseInt(document.getElementById('resizeQuality').value, 10) || 80)) / 100;
+        const link = document.createElement('a');
+        link.download = `sarkari_resized_${canvas.width}x${canvas.height}.jpg`;
+        link.href = canvas.toDataURL('image/jpeg', q);
+        link.click();
+        showToast('Resized JPG downloaded!');
+      });
+
+      // Legal / Info modals
+      const infoModal = document.getElementById('infoModal');
+      document.querySelectorAll('[data-info-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const data = INFO_CONTENT[btn.dataset.infoModal];
+          if (!data) return;
+          document.getElementById('infoModalTitle').textContent = data.title;
+          document.getElementById('infoModalBody').innerHTML = data.body;
+          infoModal.classList.remove('hidden');
+        });
+      });
+      document.getElementById('closeInfoModal').addEventListener('click', () => infoModal.classList.add('hidden'));
+      infoModal.addEventListener('click', (e) => {
+        if (e.target.id === 'infoModal') infoModal.classList.add('hidden');
+      });
+
+      renderResizedCanvas();
+    }
+
+    // Boot
+    loadState();
+    renderTicker();
+    renderHighlightBoxes();
+    initEvents();
+    calculateAge();
+    calculatePercentage();
+    calculateCgpa();
+    initUpgrades();
+    refreshView();
+  </script>
+</body>
+</html>

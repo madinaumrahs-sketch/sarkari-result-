@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel — Sarkari Result Portal</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="bg-neutral-100 min-h-screen font-sans text-neutral-900">
+  <header class="bg-[#ab183d] text-white px-4 py-3 shadow">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <div>
+        <h1 class="text-xl font-extrabold">SARKARI RESULT — ADMIN PANEL</h1>
+        <p class="text-xs text-rose-100">Manage Latest Jobs, Results, Admit Cards &amp; Answer Keys</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="/" class="bg-white/20 hover:bg-white/30 text-white text-xs font-bold px-3 py-1.5 rounded">View Website</a>
+        <button id="logoutBtn" class="hidden bg-black hover:bg-neutral-800 text-white text-xs font-bold px-3 py-1.5 rounded">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto p-4 space-y-4">
+    <!-- Login Card -->
+    <section id="loginSection" class="max-w-sm mx-auto bg-white border border-neutral-300 rounded shadow p-5 mt-8">
+      <h2 class="text-base font-extrabold text-[#ab183d] mb-3">Admin Login</h2>
+      <form id="loginForm" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Admin Password</label>
+          <input type="password" id="adminPassword" required placeholder="Enter ADMIN_PASSWORD" class="w-full border border-neutral-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#ab183d]" />
+        </div>
+        <button type="submit" class="w-full bg-[#ab183d] hover:bg-[#8d1230] text-white font-bold py-2 rounded text-sm">Login</button>
+        <p id="loginError" class="text-xs text-red-600 font-semibold hidden"></p>
+        <p class="text-[11px] text-neutral-500">Default local password: <code>SarkariAdmin@2027</code> (change via <code>ADMIN_PASSWORD</code> env variable before going live).</p>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboardSection" class="hidden space-y-4">
+      <div class="bg-white border border-neutral-300 rounded shadow p-4">
+        <h2 id="formHeading" class="text-base font-extrabold text-[#ab183d] mb-3">Add New Update</h2>
+        <form id="postForm" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <input type="hidden" id="editId" />
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold mb-1">Post Title *</label>
+            <input type="text" id="pTitle" required class="w-full border border-neutral-300 rounded px-3 py-1.5" placeholder="e.g., SSC CGL 2027 Online Form" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1">Category *</label>
+            <select id="pCategory" class="w-full border border-neutral-300 rounded px-3 py-1.5 bg-white">
+              <option value="latestjob">Latest Jobs</option>
+              <option value="result">Result</option>
+              <option value="admitcard">Admit Card</option>
+              <option value="answerkey">Answer Key</option>
+              <option value="syllabus">Syllabus</option>
+              <option value="admission">Admission</option>
+              <option value="important">Important</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1">Organization / Board</label>
+            <input type="text" id="pOrg" class="w-full border border-neutral-300 rounded px-3 py-1.5" placeholder="e.g., SSC / UPSSSC" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1">Last Date / Status</label>
+            <input type="text" id="pLastDate" class="w-full border border-neutral-300 rounded px-3 py-1.5" placeholder="e.g., 31/01/2027" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1">Badge</label>
+            <select id="pBadge" class="w-full border border-neutral-300 rounded px-3 py-1.5 bg-white">
+              <option value="NEW">NEW</option>
+              <option value="OUT">OUT</option>
+              <option value="">None</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold mb-1">Short Summary</label>
+            <textarea id="pSummary" rows="2" class="w-full border border-neutral-300 rounded px-3 py-1.5" placeholder="Short notification details..."></textarea>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold mb-1">Official URL</label>
+            <input type="url" id="pUrl" class="w-full border border-neutral-300 rounded px-3 py-1.5" placeholder="https://ssc.gov.in/" />
+          </div>
+          <div class="sm:col-span-2 flex items-center gap-2">
+            <button type="submit" id="submitPostBtn" class="bg-[#ab183d] hover:bg-[#8d1230] text-white font-bold px-4 py-2 rounded text-xs">Publish Post</button>
+            <button type="button" id="cancelEditBtn" class="hidden bg-neutral-200 hover:bg-neutral-300 text-neutral-800 font-bold px-3 py-2 rounded text-xs">Cancel Edit</button>
+            <span id="statusMsg" class="text-xs font-semibold text-emerald-700"></span>
+          </div>
+        </form>
+      </div>
+
+      <div class="bg-white border border-neutral-300 rounded shadow overflow-hidden">
+        <div class="px-4 py-3 bg-neutral-50 border-b border-neutral-200 flex items-center justify-between">
+          <h3 class="font-extrabold text-sm">All Published Posts (<span id="postCount">0</span>)</h3>
+          <button id="refreshBtn" class="text-xs font-bold text-[#0b24fb] hover:underline">Refresh</button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-neutral-100 border-b border-neutral-200">
+              <tr>
+                <th class="p-3">Title</th>
+                <th class="p-3">Category</th>
+                <th class="p-3">Status / Date</th>
+                <th class="p-3 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="postsTableBody" class="divide-y divide-neutral-200"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let token = localStorage.getItem('sr_admin_token') || '';
+    let allPosts = [];
+
+    const loginSection = document.getElementById('loginSection');
+    const dashboardSection = document.getElementById('dashboardSection');
+    const logoutBtn = document.getElementById('logoutBtn');
+
+    function setAuthUI(loggedIn) {
+      loginSection.classList.toggle('hidden', loggedIn);
+      dashboardSection.classList.toggle('hidden', !loggedIn);
+      logoutBtn.classList.toggle('hidden', !loggedIn);
+    }
+
+    async function fetchPosts() {
+      const res = await fetch('/api/posts');
+      const data = await res.json();
+      allPosts = data.posts || [];
+      document.getElementById('postCount').textContent = allPosts.length;
+      document.getElementById('postsTableBody').innerHTML = allPosts.map(p => `
+        <tr class="hover:bg-neutral-50">
+          <td class="p-3 font-semibold">${p.title} ${p.badge ? `<span class="ml-1 px-1.5 py-0.5 bg-red-600 text-white rounded text-[10px]">${p.badge}</span>` : ''}</td>
+          <td class="p-3 uppercase text-neutral-600">${p.category}</td>
+          <td class="p-3">${p.lastDate || ''}</td>
+          <td class="p-3 text-right space-x-2 whitespace-nowrap">
+            <button onclick="startEdit('${p.id}')" class="text-blue-700 font-bold hover:underline">Edit</button>
+            <button onclick="deletePost('${p.id}')" class="text-red-700 font-bold hover:underline">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    window.startEdit = function(id) {
+      const p = allPosts.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById('editId').value = p.id;
+      document.getElementById('pTitle').value = p.title || '';
+      document.getElementById('pCategory').value = p.category || 'latestjob';
+      document.getElementById('pOrg').value = p.org || '';
+      document.getElementById('pLastDate').value = p.lastDate || '';
+      document.getElementById('pBadge').value = p.badge || '';
+      document.getElementById('pSummary').value = p.summary || '';
+      document.getElementById('pUrl').value = p.url || '';
+      document.getElementById('formHeading').textContent = 'Edit Post';
+      document.getElementById('submitPostBtn').textContent = 'Save Changes';
+      document.getElementById('cancelEditBtn').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    function resetForm() {
+      document.getElementById('postForm').reset();
+      document.getElementById('editId').value = '';
+      document.getElementById('formHeading').textContent = 'Add New Update';
+      document.getElementById('submitPostBtn').textContent = 'Publish Post';
+      document.getElementById('cancelEditBtn').classList.add('hidden');
+    }
+
+    window.deletePost = async function(id) {
+      if (!confirm('Delete this post permanently?')) return;
+      const res = await fetch('/api/posts/' + id, {
+        method: 'DELETE',
+        headers: { Authorization: 'Bearer ' + token }
+      });
+      if (res.status === 401) { logout(); return; }
+      await fetchPosts();
+    };
+
+    function logout() {
+      token = '';
+      localStorage.removeItem('sr_admin_token');
+      setAuthUI(false);
+    }
+
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const errEl = document.getElementById('loginError');
+      errEl.classList.add('hidden');
+      const res = await fetch('/api/admin/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: document.getElementById('adminPassword').value })
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        errEl.textContent = data.error || 'Login failed';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      token = data.token;
+      localStorage.setItem('sr_admin_token', token);
+      setAuthUI(true);
+      await fetchPosts();
+    });
+
+    document.getElementById('postForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const id = document.getElementById('editId').value;
+      const payload = {
+        title: document.getElementById('pTitle').value.trim(),
+        category: document.getElementById('pCategory').value,
+        org: document.getElementById('pOrg').value.trim(),
+        lastDate: document.getElementById('pLastDate').value.trim(),
+        badge: document.getElementById('pBadge').value,
+        summary: document.getElementById('pSummary').value.trim(),
+        url: document.getElementById('pUrl').value.trim()
+      };
+      const res = await fetch(id ? '/api/posts/' + id : '/api/posts', {
+        method: id ? 'PUT' : 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+        body: JSON.stringify(payload)
+      });
+      if (res.status === 401) { logout(); return; }
+      const msg = document.getElementById('statusMsg');
+      msg.textContent = id ? 'Updated!' : 'Published!';
+      setTimeout(() => (msg.textContent = ''), 2500);
+      resetForm();
+      await fetchPosts();
+    });
+
+    document.getElementById('cancelEditBtn').addEventListener('click', resetForm);
+    document.getElementById('refreshBtn').addEventListener('click', fetchPosts);
+    logoutBtn.addEventListener('click', async () => {
+      try { await fetch('/api/admin/logout', { method: 'POST', headers: { Authorization: 'Bearer ' + token } }); } catch (_) {}
+      logout();
+    });
+
+    if (token) {
+      setAuthUI(true);
+      fetchPosts();
+    }
+  </script>
+</body>
+</html>
