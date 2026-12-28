@@ -2059,6 +2059,29 @@
     calculateCgpa();
     initUpgrades();
     refreshView();
+    // Load live posts published from Admin Panel (Supabase)
+    async function loadLivePostsFromBackend() {
+      try {
+        const res = await fetch('/api/posts');
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.posts) && data.posts.length > 0) {
+          const liveIds = new Set(data.posts.map(p => p.id));
+          customPosts = [
+            ...data.posts.map(p => ({
+              ...p,
+              dates: p.dates || [`Last Date / Status: ${p.lastDate || 'Open'}`],
+              fees: p.fees || ['Check official notification']
+            })),
+            ...customPosts.filter(p => !liveIds.has(p.id))
+          ];
+          refreshView();
+        }
+      } catch (_) {
+        // Offline / preview mode: keep built-in sample posts
+      }
+    }
+    loadLivePostsFromBackend();
   </script>
 </body>
 </html>
